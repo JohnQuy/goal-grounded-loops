@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240" role="img" aria-label="Same goal outcome, very different context cost" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+<rect width="760" height="240" fill="#fcfcfb"/>
+<text x="16" y="22" font-size="15" font-weight="600" fill="#0b0b0b">Same goal outcome, very different context cost</text>
+<text x="16" y="42" font-size="12" fill="#52514e">Goal-charter loop, cycle-1000 KPI uplift in brackets (all within each other’s 95% CI)</text>
+<text x="220" y="85" font-size="12" fill="#0b0b0b" text-anchor="end">Context compaction (38.1)</text>
+<path d="M230,72 h418.78068410462777 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-418.78068410462777 z" fill="#9fbfe8"/>
+<text x="660.7806841046278" y="85" font-size="12" fill="#0b0b0b">105.1k</text>
+<text x="220" y="119" font-size="12" fill="#0b0b0b" text-anchor="end">Compaction + grep over log (37.6)</text>
+<path d="M230,106 h436 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-436 z" fill="#9fbfe8"/>
+<text x="678" y="119" font-size="12" fill="#0b0b0b">109.3k</text>
+<text x="220" y="153" font-size="12" fill="#0b0b0b" text-anchor="end">Vector RAG over notes (35.4)</text>
+<path d="M230,140 h77.46881287726359 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-77.46881287726359 z" fill="#9fbfe8"/>
+<text x="319.4688128772636" y="153" font-size="12" fill="#0b0b0b">20.2k</text>
+<text x="220" y="187" font-size="12" fill="#0b0b0b" text-anchor="end">Structured memory (38)</text>
+<path d="M230,174 h23.130784708249507 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-23.130784708249507 z" fill="#2a78d6"/>
+<text x="265.1307847082495" y="187" font-size="12" fill="#0b0b0b">6.7k</text>
+<line x1="230" x2="230" y1="64" y2="206" stroke="#b9b8b2"/>
+<text x="450" y="228" font-size="12" fill="#52514e" text-anchor="middle">Context tokens per cycle (mean)</text>
+</svg>

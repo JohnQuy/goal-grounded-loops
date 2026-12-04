@@ -1,0 +1,37 @@
+[
+  {
+    "variant": "full charter",
+    "uplift1000": 38,
+    "ci": 4.8,
+    "harmCycles": 524,
+    "wasted": 53
+  },
+  {
+    "variant": "− control group (before/after only)",
+    "uplift1000": 32.4,
+    "ci": 3.8,
+    "harmCycles": 834,
+    "wasted": 49
+  },
+  {
+    "variant": "− scheduled re-verification",
+    "uplift1000": 26.4,
+    "ci": 4.3,
+    "harmCycles": 730,
+    "wasted": 89
+  },
+  {
+    "variant": "− swap-out of weakest change",
+    "uplift1000": 24.5,
+    "ci": 4.2,
+    "harmCycles": 783,
+    "wasted": 53
+  },
+  {
+    "variant": "− all three (budget gate only)",
+    "uplift1000": -1,
+    "ci": 2.9,
+    "harmCycles": 985,
+    "wasted": 92
+  }
+]

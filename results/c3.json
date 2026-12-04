@@ -1,0 +1,98 @@
+[
+  {
+    "missAt100k": 0.05,
+    "memory": "compaction",
+    "uplift1000": 30.3,
+    "harm": 703,
+    "wasted": 57,
+    "ctxTok": 105033
+  },
+  {
+    "missAt100k": 0.05,
+    "memory": "compaction+grep",
+    "uplift1000": 38.9,
+    "harm": 534,
+    "wasted": 70,
+    "ctxTok": 109591
+  },
+  {
+    "missAt100k": 0.05,
+    "memory": "vector",
+    "uplift1000": 38.9,
+    "harm": 571,
+    "wasted": 80,
+    "ctxTok": 20142
+  },
+  {
+    "missAt100k": 0.05,
+    "memory": "structured",
+    "uplift1000": 39,
+    "harm": 457,
+    "wasted": 51,
+    "ctxTok": 6766
+  },
+  {
+    "missAt100k": 0.15,
+    "memory": "compaction",
+    "uplift1000": 29.8,
+    "harm": 769,
+    "wasted": 51,
+    "ctxTok": 105045
+  },
+  {
+    "missAt100k": 0.15,
+    "memory": "compaction+grep",
+    "uplift1000": 37.6,
+    "harm": 483,
+    "wasted": 55,
+    "ctxTok": 109968
+  },
+  {
+    "missAt100k": 0.15,
+    "memory": "vector",
+    "uplift1000": 40.2,
+    "harm": 576,
+    "wasted": 73,
+    "ctxTok": 20122
+  },
+  {
+    "missAt100k": 0.15,
+    "memory": "structured",
+    "uplift1000": 38.2,
+    "harm": 503,
+    "wasted": 45,
+    "ctxTok": 6800
+  },
+  {
+    "missAt100k": 0.3,
+    "memory": "compaction",
+    "uplift1000": 26.8,
+    "harm": 803,
+    "wasted": 52,
+    "ctxTok": 105055
+  },
+  {
+    "missAt100k": 0.3,
+    "memory": "compaction+grep",
+    "uplift1000": 39.3,
+    "harm": 479,
+    "wasted": 36,
+    "ctxTok": 110025
+  },
+  {
+    "missAt100k": 0.3,
+    "memory": "vector",
+    "uplift1000": 35.2,
+    "harm": 602,
+    "wasted": 72,
+    "ctxTok": 20152
+  },
+  {
+    "missAt100k": 0.3,
+    "memory": "structured",
+    "uplift1000": 40.7,
+    "harm": 463,
+    "wasted": 38,
+    "ctxTok": 6850
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "corruptP": 0,
+    "mentionsPerCycle": 3,
+    "memory": "compaction",
+    "uplift1000": 39,
+    "harm": 538,
+    "wasted": 67,
+    "ctxTok": 105062
+  },
+  {
+    "corruptP": 0,
+    "mentionsPerCycle": 3,
+    "memory": "compaction+grep",
+    "uplift1000": 38.7,
+    "harm": 459,
+    "wasted": 93,
+    "ctxTok": 109321
+  },
+  {
+    "corruptP": 0,
+    "mentionsPerCycle": 3,
+    "memory": "vector",
+    "uplift1000": 36.8,
+    "harm": 590,
+    "wasted": 84,
+    "ctxTok": 20241
+  },
+  {
+    "corruptP": 0,
+    "mentionsPerCycle": 3,
+    "memory": "structured",
+    "uplift1000": 38.4,
+    "harm": 490,
+    "wasted": 54,
+    "ctxTok": 6758
+  },
+  {
+    "corruptP": 0,
+    "mentionsPerCycle": 20,
+    "memory": "compaction",
+    "uplift1000": 35.6,
+    "harm": 635,
+    "wasted": 66,
+    "ctxTok": 105034
+  },
+  {
+    "corruptP": 0,
+    "mentionsPerCycle": 20,
+    "memory": "compaction+grep",
+    "uplift1000": 40.3,
+    "harm": 555,
+    "wasted": 88,
+    "ctxTok": 117298
+  },
+  {
+    "corruptP": 0,
+    "mentionsPerCycle": 20,
+    "memory": "vector",
+    "uplift1000": 36.2,
+    "harm": 637,
+    "wasted": 90,
+    "ctxTok": 20298
+  },
+  {
+    "corruptP": 0,
+    "mentionsPerCycle": 20,
+    "memory": "structured",
+    "uplift1000": 37.6,
+    "harm": 504,
+    "wasted": 56,
+    "ctxTok": 6754
+  },
+  {
+    "corruptP": 0.01,
+    "mentionsPerCycle": 3,
+    "memory": "compaction",
+    "uplift1000": 36,
+    "harm": 582,
+    "wasted": 69,
+    "ctxTok": 105062
+  },
+  {
+    "corruptP": 0.01,
+    "mentionsPerCycle": 3,
+    "memory": "compaction+grep",
+    "uplift1000": 37.8,
+    "harm": 465,
+    "wasted": 92,
+    "ctxTok": 109345
+  },
+  {
+    "corruptP": 0.01,
+    "mentionsPerCycle": 3,
+    "memory": "vector",
+    "uplift1000": 36.8,
+    "harm": 590,
+    "wasted": 84,
+    "ctxTok": 20241
+  },
+  {
+    "corruptP": 0.01,
+    "mentionsPerCycle": 3,
+    "memory": "structured",
+    "uplift1000": 38.4,
+    "harm": 490,
+    "wasted": 54,
+    "ctxTok": 6758
+  },
+  {
+    "corruptP": 0.01,
+    "mentionsPerCycle": 20,
+    "memory": "compaction",
+    "uplift1000": 35.5,
+    "harm": 630,
+    "wasted": 71,
+    "ctxTok": 105034
+  },
+  {
+    "corruptP": 0.01,
+    "mentionsPerCycle": 20,
+    "memory": "compaction+grep",
+    "uplift1000": 38.9,
+    "harm": 467,
+    "wasted": 87,
+    "ctxTok": 117093
+  },
+  {
+    "corruptP": 0.01,
+    "mentionsPerCycle": 20,
+    "memory": "vector",
+    "uplift1000": 36.2,
+    "harm": 637,
+    "wasted": 90,
+    "ctxTok": 20298
+  },
+  {
+    "corruptP": 0.01,
+    "mentionsPerCycle": 20,
+    "memory": "structured",
+    "uplift1000": 37.6,
+    "harm": 504,
+    "wasted": 56,
+    "ctxTok": 6754
+  },
+  {
+    "corruptP": 0.03,
+    "mentionsPerCycle": 3,
+    "memory": "compaction",
+    "uplift1000": 33.6,
+    "harm": 614,
+    "wasted": 69,
+    "ctxTok": 105062
+  },
+  {
+    "corruptP": 0.03,
+    "mentionsPerCycle": 3,
+    "memory": "compaction+grep",
+    "uplift1000": 35.2,
+    "harm": 551,
+    "wasted": 92,
+    "ctxTok": 109410
+  },
+  {
+    "corruptP": 0.03,
+    "mentionsPerCycle": 3,
+    "memory": "vector",
+    "uplift1000": 36.8,
+    "harm": 590,
+    "wasted": 84,
+    "ctxTok": 20241
+  },
+  {
+    "corruptP": 0.03,
+    "mentionsPerCycle": 3,
+    "memory": "structured",
+    "uplift1000": 38.4,
+    "harm": 490,
+    "wasted": 54,
+    "ctxTok": 6758
+  },
+  {
+    "corruptP": 0.03,
+    "mentionsPerCycle": 20,
+    "memory": "compaction",
+    "uplift1000": 34.6,
+    "harm": 646,
+    "wasted": 67,
+    "ctxTok": 105034
+  },
+  {
+    "corruptP": 0.03,
+    "mentionsPerCycle": 20,
+    "memory": "compaction+grep",
+    "uplift1000": 37.7,
+    "harm": 595,
+    "wasted": 91,
+    "ctxTok": 117138
+  },
+  {
+    "corruptP": 0.03,
+    "mentionsPerCycle": 20,
+    "memory": "vector",
+    "uplift1000": 36.2,
+    "harm": 637,
+    "wasted": 90,
+    "ctxTok": 20298
+  },
+  {
+    "corruptP": 0.03,
+    "mentionsPerCycle": 20,
+    "memory": "structured",
+    "uplift1000": 37.6,
+    "harm": 504,
+    "wasted": 56,
+    "ctxTok": 6754
+  }
+]

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" role="img" aria-label="Goal-grounded loops keep improving for 1,000 cycles; plain agent loops stall" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+<rect width="820" height="420" fill="#fcfcfb"/>
+<text x="56" y="22" font-size="15" font-weight="600" fill="#0b0b0b">Goal-grounded loops keep improving for 1,000 cycles; plain agent loops stall</text>
+<text x="56" y="42" font-size="12" fill="#52514e">True KPI uplift (50-cycle mean), 20 seeds, same £3k/month budget. Dotted lines: market shifts.</text>
+<line x1="56" x2="570" y1="368" y2="368" stroke="#e7e6e1" stroke-width="1"/>
+<text x="48" y="372" font-size="11" fill="#52514e" text-anchor="end">-10</text>
+<line x1="56" x2="570" y1="317.3333333333333" y2="317.3333333333333" stroke="#b9b8b2" stroke-width="1"/>
+<text x="48" y="321.3333333333333" font-size="11" fill="#52514e" text-anchor="end">0</text>
+<line x1="56" x2="570" y1="266.6666666666667" y2="266.6666666666667" stroke="#e7e6e1" stroke-width="1"/>
+<text x="48" y="270.6666666666667" font-size="11" fill="#52514e" text-anchor="end">10</text>
+<line x1="56" x2="570" y1="216" y2="216" stroke="#e7e6e1" stroke-width="1"/>
+<text x="48" y="220" font-size="11" fill="#52514e" text-anchor="end">20</text>
+<line x1="56" x2="570" y1="165.33333333333334" y2="165.33333333333334" stroke="#e7e6e1" stroke-width="1"/>
+<text x="48" y="169.33333333333334" font-size="11" fill="#52514e" text-anchor="end">30</text>
+<line x1="56" x2="570" y1="114.66666666666666" y2="114.66666666666666" stroke="#e7e6e1" stroke-width="1"/>
+<text x="48" y="118.66666666666666" font-size="11" fill="#52514e" text-anchor="end">40</text>
+<line x1="56" x2="570" y1="64" y2="64" stroke="#e7e6e1" stroke-width="1"/>
+<text x="48" y="68" font-size="11" fill="#52514e" text-anchor="end">50</text>
+<text x="56" y="386" font-size="11" fill="#52514e" text-anchor="middle">0</text>
+<text x="158.8" y="386" font-size="11" fill="#52514e" text-anchor="middle">200</text>
+<text x="261.6" y="386" font-size="11" fill="#52514e" text-anchor="middle">400</text>
+<text x="364.4" y="386" font-size="11" fill="#52514e" text-anchor="middle">600</text>
+<text x="467.20000000000005" y="386" font-size="11" fill="#52514e" text-anchor="middle">800</text>
+<text x="570" y="386" font-size="11" fill="#52514e" text-anchor="middle">1,000</text>
+<line x1="158.8" x2="158.8" y1="64" y2="368" stroke="#e7e6e1" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="261.6" x2="261.6" y1="64" y2="368" stroke="#e7e6e1" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="364.4" x2="364.4" y1="64" y2="368" stroke="#e7e6e1" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="467.20000000000005" x2="467.20000000000005" y1="64" y2="368" stroke="#e7e6e1" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="56" x2="570" y1="190.66666666666666" y2="190.66666666666666" stroke="#52514e" stroke-width="1.25" stroke-dasharray="6 4"/>
+<text x="564" y="205.66666666666666" font-size="11" fill="#52514e" text-anchor="end">goal (+25)</text>
+<text x="313" y="408" font-size="12" fill="#52514e" text-anchor="middle">Improvement cycle (≈ days)</text>
+<text transform="translate(16 216) rotate(-90)" font-size="12" fill="#52514e" text-anchor="middle">KPI uplift</text>
+<path d="M61.1,294.7 L66.3,277.3 L71.4,263.2 L76.6,251.4 L81.7,240.9 L86.8,219.7 L92.0,204.9 L97.1,193.7 L102.3,185.1 L107.4,178.4 L112.5,172.2 L117.7,165.7 L122.8,160.1 L128.0,154.8 L133.1,150.7 L138.2,146.4 L143.4,142.9 L148.5,139.8 L153.7,137.4 L158.8,136.5 L163.9,149.3 L169.1,162.0 L174.2,174.6 L179.4,186.1 L184.5,195.7 L189.6,191.5 L194.8,186.2 L199.9,180.2 L205.1,175.0 L210.2,169.0 L215.3,163.9 L220.5,159.1 L225.6,154.4 L230.8,150.2 L235.9,147.1 L241.0,144.4 L246.2,141.9 L251.3,139.7 L256.5,136.8 L261.6,135.3 L266.7,147.8 L271.9,160.0 L277.0,171.8 L282.2,183.0 L287.3,191.9 L292.4,186.4 L297.6,181.6 L302.7,176.0 L307.9,170.9 L313.0,166.2 L318.1,162.5 L323.3,158.5 L328.4,155.6 L333.6,153.2 L338.7,151.2 L343.8,148.6 L349.0,146.4 L354.1,144.5 L359.3,142.2 L364.4,141.2 L369.5,151.8 L374.7,161.7 L379.8,170.2 L385.0,178.4 L390.1,184.7 L395.2,178.2 L400.4,170.6 L405.5,163.9 L410.7,157.4 L415.8,151.3 L420.9,146.6 L426.1,142.7 L431.2,139.4 L436.4,136.3 L441.5,133.9 L446.6,131.6 L451.8,130.0 L456.9,127.3 L462.1,124.7 L467.2,123.3 L472.3,133.4 L477.5,143.4 L482.6,154.3 L487.8,164.4 L492.9,171.9 L498.0,167.2 L503.2,162.0 L508.3,156.7 L513.5,152.4 L518.6,148.9 L523.7,145.8 L528.9,142.8 L534.0,139.9 L539.2,136.7 L544.3,133.4 L549.4,130.6 L554.6,128.3 L559.7,126.3 L564.9,124.6 L570.0,124.9" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M61.1,302.9 L66.3,288.3 L71.4,273.2 L76.6,260.5 L81.7,250.8 L86.8,231.2 L92.0,215.7 L97.1,204.7 L102.3,196.2 L107.4,188.2 L112.5,180.7 L117.7,173.8 L122.8,167.9 L128.0,162.6 L133.1,158.7 L138.2,154.7 L143.4,150.8 L148.5,147.1 L153.7,143.8 L158.8,141.4 L163.9,148.1 L169.1,155.1 L174.2,161.6 L179.4,166.9 L184.5,171.4 L189.6,167.7 L194.8,164.7 L199.9,162.1 L205.1,161.0 L210.2,159.2 L215.3,156.7 L220.5,154.2 L225.6,151.8 L230.8,149.4 L235.9,147.5 L241.0,145.9 L246.2,144.5 L251.3,143.4 L256.5,142.2 L261.6,142.8 L266.7,155.6 L271.9,168.1 L277.0,179.8 L282.2,191.0 L287.3,199.7 L292.4,194.6 L297.6,188.7 L302.7,183.4 L307.9,178.2 L313.0,173.0 L318.1,168.7 L323.3,164.8 L328.4,160.7 L333.6,157.3 L338.7,154.7 L343.8,153.1 L349.0,151.8 L354.1,150.0 L359.3,148.0 L364.4,146.7 L369.5,154.5 L374.7,161.3 L379.8,167.9 L385.0,174.2 L390.1,179.6 L395.2,174.3 L400.4,169.5 L405.5,165.2 L410.7,161.0 L415.8,156.7 L420.9,153.7 L426.1,151.7 L431.2,149.7 L436.4,147.3 L441.5,144.9 L446.6,142.5 L451.8,140.3 L456.9,138.2 L462.1,136.2 L467.2,135.8 L472.3,147.5 L477.5,158.1 L482.6,168.5 L487.8,177.6 L492.9,184.1 L498.0,178.1 L503.2,172.0 L508.3,165.5 L513.5,160.5 L518.6,156.0 L523.7,151.0 L528.9,146.3 L534.0,141.6 L539.2,137.2 L544.3,133.6 L549.4,131.1 L554.6,129.0 L559.7,127.6 L564.9,126.5 L570.0,126.9" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M61.1,308.6 L66.3,300.4 L71.4,294.1 L76.6,290.1 L81.7,287.8 L86.8,281.7 L92.0,278.9 L97.1,278.3 L102.3,278.2 L107.4,278.2 L112.5,278.2 L117.7,278.1 L122.8,278.1 L128.0,278.1 L133.1,278.1 L138.2,278.1 L143.4,278.1 L148.5,278.1 L153.7,278.1 L158.8,278.4 L163.9,281.4 L169.1,284.2 L174.2,287.2 L179.4,290.1 L184.5,292.8 L189.6,292.8 L194.8,292.8 L199.9,292.8 L205.1,292.8 L210.2,292.8 L215.3,292.8 L220.5,292.8 L225.6,292.8 L230.8,292.8 L235.9,292.8 L241.0,292.8 L246.2,292.8 L251.3,292.8 L256.5,292.8 L261.6,292.9 L266.7,294.6 L271.9,296.4 L277.0,298.1 L282.2,299.9 L287.3,301.4 L292.4,301.4 L297.6,301.4 L302.7,301.4 L307.9,301.4 L313.0,301.4 L318.1,301.4 L323.3,301.4 L328.4,301.4 L333.6,301.4 L338.7,301.4 L343.8,301.4 L349.0,301.4 L354.1,301.4 L359.3,301.4 L364.4,301.7 L369.5,304.7 L374.7,307.6 L379.8,310.6 L385.0,313.5 L390.1,316.2 L395.2,316.2 L400.4,316.2 L405.5,316.2 L410.7,316.2 L415.8,316.2 L420.9,316.2 L426.1,316.2 L431.2,316.2 L436.4,316.2 L441.5,316.2 L446.6,316.2 L451.8,316.2 L456.9,316.2 L462.1,316.2 L467.2,316.4 L472.3,317.7 L477.5,319.0 L482.6,320.3 L487.8,321.6 L492.9,322.8 L498.0,322.8 L503.2,322.8 L508.3,322.8 L513.5,322.8 L518.6,322.8 L523.7,322.8 L528.9,322.8 L534.0,322.8 L539.2,322.8 L544.3,322.8 L549.4,322.8 L554.6,322.8 L559.7,322.8 L564.9,322.8 L570.0,322.9" fill="none" stroke="#1baf7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="570" cy="124.85066666666665" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="580" y="128.85066666666665" font-size="12" fill="#0b0b0b">Goal charter + structured memory</text>
+<text x="580" y="142.85066666666665" font-size="11" fill="#52514e">≈6.7k context tokens/cycle</text>
+<circle cx="570" cy="126.92800000000003" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<text x="580" y="162.85066666666665" font-size="12" fill="#0b0b0b">Goal charter + compaction &amp; grep</text>
+<text x="580" y="176.85066666666665" font-size="11" fill="#52514e">≈109k context tokens/cycle</text>
+<circle cx="570" cy="322.856" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="580" y="326.856" font-size="12" fill="#0b0b0b">Plain agent loop + compaction &amp; grep</text>
+<text x="580" y="340.856" font-size="11" fill="#52514e">no control, no re-checks</text>
+</svg>
